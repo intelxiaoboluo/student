@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>课程目标达成度调查问卷</title>
+<style>
+*{box-sizing:border-box;font-family:"Microsoft YaHei",sans-serif}
+body{background:#f5f7fa;padding:20px}
+.container{max-width:800px;margin:0 auto;background:#fff;padding:30px;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,0.1)}
+h1{text-align:center;color:#2c3e50;margin-bottom:30px}
+.info{margin-bottom:30px;padding:20px;background:#f8f9fa;border-radius:8px}
+.info-item{margin-bottom:15px}
+label{display:block;margin-bottom:8px;font-weight:600;color:#34495e}
+input[type="text"]{width:100%;padding:10px;border:1px solid #ddd;border-radius:5px}
+.section{margin-bottom:30px;padding:20px;border:1px solid #eee;border-radius:8px}
+.section h3{color:#2980b9;margin-bottom:20px;padding-bottom:10px;border-bottom:2px solid #e3f2fd}
+.question{margin-bottom:20px;padding-left:10px;border-left:3px solid #3498db}
+.question-text{margin-bottom:10px}
+.options{display:flex;gap:20px;flex-wrap:wrap}
+.option{display:flex;align-items:center;cursor:pointer}
+.btn-box{text-align:center;margin-top:30px}
+button{padding:12px 30px;background:#3498db;color:#fff;border:none;border-radius:5px;cursor:pointer;margin:0 10px}
+button:hover{background:#2980b9}
+#result{margin-top:30px;padding:20px;background:#e8f4fd;border-radius:8px;display:none}
+.total{font-weight:bold;color:#e74c3c;font-size:18px;margin-top:15px}
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>课程目标达成度调查问卷</h1>
+
+  <!-- 基础信息 -->
+  <div class="info">
+    <div class="info-item">
+      <label>学号</label>
+      <input type="text" id="xh" placeholder="请输入学号">
+    </div>
+    <div class="info-item">
+      <label>姓名</label>
+      <input type="text" id="xm" placeholder="请输入姓名">
+    </div>
+  </div>
+
+  <!-- 目标1：现代工具与分析能力 -->
+  <div class="section">
+    <h3>课程目标1：使用现代工具和分析能力</h3>
+    <div class="question">
+      <div class="question-text">1.1 能熟练使用现代工具解决实际问题</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g1_q1" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g1_q1" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g1_q1" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+    <div class="question">
+      <div class="question-text">1.2 能运用数据分析方法分析专业问题</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g1_q2" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g1_q2" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g1_q2" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+    <div class="question">
+      <div class="question-text">1.3 能根据分析结果提出合理解决方案</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g1_q3" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g1_q3" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g1_q3" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 目标2：科学研究能力 -->
+  <div class="section">
+    <h3>课程目标2：科学研究能力</h3>
+    <div class="question">
+      <div class="question-text">2.1 能独立设计简单的科学研究方案</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g2_q1" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g2_q1" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g2_q1" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+    <div class="question">
+      <div class="question-text">2.2 能收集、整理和分析研究数据</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g2_q2" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g2_q2" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g2_q2" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 目标3：个人与团队合作能力 -->
+  <div class="section">
+    <h3>课程目标3：个人和团队合作能力</h3>
+    <div class="question">
+      <div class="question-text">3.1 能独立完成分配的学习和工作任务</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g3_q1" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g3_q1" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g3_q1" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+    <div class="question">
+      <div class="question-text">3.2 能与团队成员有效沟通并解决合作问题</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g3_q2" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g3_q2" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g3_q2" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+    <div class="question">
+      <div class="question-text">3.3 能有效参与团队讨论并贡献想法</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g3_q3" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g3_q3" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g3_q3" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 目标4：职业规范 -->
+  <div class="section">
+    <h3>课程目标4：职业规范</h3>
+    <div class="question">
+      <div class="question-text">4.1 了解本专业相关的职业伦理和道德规范</div>
+      <div class="options">
+        <label class="option"><input type="radio" name="g4_q1" value="1.0"> 完全达成(1.0)</label>
+        <label class="option"><input type="radio" name="g4_q1" value="0.7"> 较好达成(0.7)</label>
+        <label class="option"><input type="radio" name="g4_q1" value="0.4"> 未达成(0.4)</label>
+      </div>
+    </div>
+  </div>
+
+  <!-- 按钮区域 -->
+  <div class="btn-box">
+    <button onclick="calc()">计算结果</button>
+    <button onclick="reset()">重置</button>
+  </div>
+
+  <!-- 结果展示 -->
+  <div id="result">
+    <p><strong>学号：</strong><span id="rxh"></span></p>
+    <p><strong>姓名：</strong><span id="rxm"></span></p>
+    <p><strong>目标1得分：</strong><span id="s1"></span></p>
+    <p><strong>目标2得分：</strong><span id="s2"></span></p>
+    <p><strong>目标3得分：</strong><span id="s3"></span></p>
+    <p><strong>目标4得分：</strong><span id="s4"></span></p>
+    <p class="total"><strong>总体平均得分：</strong><span id="avg"></span></p>
+  </div>
+</div>
+
+<script>
+// 简化DOM获取
+function $(id){return document.getElementById(id)}
+
+// 核心：将平均分映射为 1.0/0.7/0.4
+function getStandardScore(avg) {
+  if (avg >= 0.85) return 1.0;   // 接近1.0的区间
+  else if (avg >= 0.55) return 0.7; // 接近0.7的区间
+  else return 0.4;               // 接近0.4的区间
+}
+
+// 计算单个目标的得分（收集所有小题分数→算平均分→映射为标准分）
+function calcTargetScore(targetPrefix) {
+  let scores = [];
+  let qIndex = 1;
+  
+  // 循环收集该目标下所有小题的分数
+  while(true) {
+    const radio = document.querySelector(`input[name="${targetPrefix}_q${qIndex}"]:checked`);
+    if (!radio) break; // 没有更多小题则停止
+    scores.push(parseFloat(radio.value));
+    qIndex++;
+  }
+  
+  // 验证是否填写完整
+  if (scores.length === 0) return null;
+  
+  // 计算平均分并映射为标准分
+  const avg = scores.reduce((sum, val) => sum + val, 0) / scores.length;
+  return getStandardScore(avg);
+}
+
+// 主计算函数
+function calc(){
+  // 1. 验证基础信息
+  const xh = $("xh").value.trim();
+  const xm = $("xm").value.trim();
+  if(!xh || !xm){
+    alert("请填写完整的学号和姓名！");
+    return;
+  }
+
+  // 2. 计算每个目标的标准得分
+  const s1 = calcTargetScore("g1");
+  const s2 = calcTargetScore("g2");
+  const s3 = calcTargetScore("g3");
+  const s4 = calcTargetScore("g4");
+
+  // 3. 验证所有目标都已填写
+  if ([s1, s2, s3, s4].some(val => val === null)) {
+    alert("请完成所有问题的选择！");
+    return;
+  }
+
+  // 4. 计算总体平均分（标准分的平均，再映射为最终标准分）
+  const totalAvg = (s1 + s2 + s3 + s4) / 4;
+  const finalAvg = getStandardScore(totalAvg);
+
+  // 5. 展示结果
+  $("rxh").textContent = xh;
+  $("rxm").textContent = xm;
+  $("s1").textContent = s1.toFixed(1);
+  $("s2").textContent = s2.toFixed(1);
+  $("s3").textContent = s3.toFixed(1);
+  $("s4").textContent = s4.toFixed(1);
+  $("avg").textContent = finalAvg.toFixed(1);
+  
+  $("result").style.display = "block";
+  // 滚动到结果区域
+  $("result").scrollIntoView({behavior: "smooth"});
+}
+
+// 重置函数
+function reset(){
+  // 清空输入框
+  $("xh").value = "";
+  $("xm").value = "";
+  
+  // 取消所有单选框选中状态
+  document.querySelectorAll('input[type="radio"]').forEach(r => r.checked = false);
+  
+  // 隐藏结果
+  $("result").style.display = "none";
+}
+</script>
+</body>
+</html>
